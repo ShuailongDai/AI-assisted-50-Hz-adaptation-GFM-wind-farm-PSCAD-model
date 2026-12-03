@@ -11,6 +11,8 @@ This adaptation is not an official EPRI release and is not endorsed by EPRI or t
 
 Feedback, bug reports, validation results and suggested corrections are welcome through GitHub Issues or pull requests.
 
+(Left:50Hz; Right 60 Hz)
+
 
 <img width="448" height="490" alt="837ad6ffec620c4acc44afd062f7d91b" src="https://github.com/user-attachments/assets/b1c653c9-198a-4767-ac8c-52c8c8997d67" />
 
