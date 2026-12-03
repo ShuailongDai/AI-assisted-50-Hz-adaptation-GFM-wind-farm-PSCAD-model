@@ -1,0 +1,393 @@
+{
+  "source": "D:\\OneDrive\\0 Reseach\\GFM\\PERI\\wf\\Generic Type IV Wind Turbine.pscx",
+  "output": "C:\\Users\\daish\\Documents\\Senior engineer\\Wind_Turbine_50Hz\\Generic_Type_IV_Wind_Turbine_50Hz.pscx",
+  "source_sha256": "752e4935f4a85d0356a66561c695b73055a9a72f92614108f7a140521a972d43",
+  "output_sha256": "10d1839aff0db2b07740653ad95cb15baa926a41ea60f1590df61d273545aa5e",
+  "changes": [
+    {
+      "scope": "Instance",
+      "component": "master:multimeter",
+      "id": "1157103406",
+      "parameter": "Freq",
+      "before": "60",
+      "after": "50",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "Generic_Type_IV_Wind_Turbine:PPC_1_2",
+      "id": "1693164962",
+      "parameter": "freq_base",
+      "before": "60",
+      "after": "50",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "Generic_Type_IV_Wind_Turbine:GFM_Type_4",
+      "id": "306472313",
+      "parameter": "System_Freq",
+      "before": "60",
+      "after": "50",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:source3",
+      "id": "923948478",
+      "parameter": "F",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:source3",
+      "id": "923948478",
+      "parameter": "F0",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:const",
+      "id": "578451154",
+      "parameter": "Value",
+      "before": "377",
+      "after": "314.1592653589793",
+      "reason": "Main angular-frequency reference = 2*pi*50"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:src_ccin_1",
+      "id": "906088124",
+      "parameter": "f",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:source_1",
+      "id": "302079463",
+      "parameter": "f",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:source_1",
+      "id": "1190424405",
+      "parameter": "f",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:source_1",
+      "id": "1872840102",
+      "parameter": "f",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:source_1",
+      "id": "942194186",
+      "parameter": "f",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:src_ccin_1",
+      "id": "1367988410",
+      "parameter": "f",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "Generic_Type_IV_Wind_Turbine:Sine_Filter",
+      "id": "1375574432",
+      "parameter": "Freq",
+      "before": "60",
+      "after": "50",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "Generic_Type_IV_Wind_Turbine:Sine_Filter",
+      "id": "1423640060",
+      "parameter": "Freq",
+      "before": "60",
+      "after": "50",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "Generic_Type_IV_Wind_Turbine:Sine_Filter",
+      "id": "190556189",
+      "parameter": "Freq",
+      "before": "60",
+      "after": "50",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:fft",
+      "id": "944198239",
+      "parameter": "F",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:fft",
+      "id": "1567487904",
+      "parameter": "F",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:multimeter",
+      "id": "1570006580",
+      "parameter": "Freq",
+      "before": "60.0",
+      "after": "50.0",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:source_1",
+      "id": "2144314641",
+      "parameter": "f",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:source_1",
+      "id": "1770471199",
+      "parameter": "f",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:source_1",
+      "id": "578403189",
+      "parameter": "f",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:multimeter",
+      "id": "231468612",
+      "parameter": "Freq",
+      "before": "60.0",
+      "after": "50.0",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:integral",
+      "id": "1782568125",
+      "parameter": "Yo",
+      "before": "377",
+      "after": "314.1592653589793",
+      "reason": "VSM angular-frequency integrator initial condition"
+    },
+    {
+      "scope": "Instance",
+      "component": "master:fft",
+      "id": "157567801",
+      "parameter": "F",
+      "before": "60.0 [Hz]",
+      "after": "50.0 [Hz]",
+      "reason": "Nominal frequency; controlled-source fallback values also aligned"
+    },
+    {
+      "scope": "Definition default",
+      "component": "Omega Base",
+      "id": "",
+      "parameter": "w_base",
+      "before": "376.99",
+      "after": "314.1592653589793",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    },
+    {
+      "scope": "Definition default",
+      "component": "System frequency ",
+      "id": "",
+      "parameter": "System_Freq",
+      "before": "60",
+      "after": "50",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    },
+    {
+      "scope": "Definition default",
+      "component": "Frequency",
+      "id": "",
+      "parameter": "F",
+      "before": "60",
+      "after": "50",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    },
+    {
+      "scope": "Definition default",
+      "component": "Frequency",
+      "id": "",
+      "parameter": "F",
+      "before": "60",
+      "after": "50",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    },
+    {
+      "scope": "Definition default",
+      "component": "Freq",
+      "id": "",
+      "parameter": "Freq",
+      "before": "60",
+      "after": "50",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    },
+    {
+      "scope": "Definition default",
+      "component": "Frequency",
+      "id": "",
+      "parameter": "Freq",
+      "before": "60",
+      "after": "50",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    },
+    {
+      "scope": "Definition default",
+      "component": "Base frequency",
+      "id": "",
+      "parameter": "w0",
+      "before": "376.99",
+      "after": "314.1592653589793",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    },
+    {
+      "scope": "Definition default",
+      "component": "Base frequency",
+      "id": "",
+      "parameter": "w0",
+      "before": "376.99",
+      "after": "314.1592653589793",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    },
+    {
+      "scope": "Definition default",
+      "component": "System frequency",
+      "id": "",
+      "parameter": "freq_base",
+      "before": "60.0",
+      "after": "50.0",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    },
+    {
+      "scope": "Definition default",
+      "component": "Base frequency",
+      "id": "",
+      "parameter": "w0",
+      "before": "376.99",
+      "after": "314.1592653589793",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    },
+    {
+      "scope": "Definition default",
+      "component": "nominal angular frequency rad/s",
+      "id": "",
+      "parameter": "w_nom",
+      "before": "377.0",
+      "after": "314.1592653589793",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    },
+    {
+      "scope": "Definition default",
+      "component": "nominal angular frequency rad/s",
+      "id": "",
+      "parameter": "w_nom",
+      "before": "377.0",
+      "after": "314.1592653589793",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    },
+    {
+      "scope": "Definition default",
+      "component": "nominal angular frequency rad/s",
+      "id": "",
+      "parameter": "w_nom",
+      "before": "377.0",
+      "after": "314.1592653589793",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    },
+    {
+      "scope": "Definition default",
+      "component": "nominal frequency rad/s",
+      "id": "",
+      "parameter": "w_nom",
+      "before": "377.0",
+      "after": "314.1592653589793",
+      "reason": "Default frequency for component instantiation / omitted inputs"
+    }
+  ],
+  "checks": [
+    [
+      "XML parsing",
+      "PASS",
+      "Converted file is well-formed XML."
+    ],
+    [
+      "Structural preservation",
+      "PASS",
+      "135410 XML elements retained in original order; only recorded values differ."
+    ],
+    [
+      "Nominal frequency literals",
+      "PASS",
+      "No 60 Hz literals remain in the audited instance frequency fields."
+    ],
+    [
+      "Default frequency values",
+      "PASS",
+      "14 frequency-related definition defaults updated."
+    ],
+    [
+      "Protected parameters",
+      "PASS",
+      "Scale, wpm, filter cutoff settings, time step, sample step and duration unchanged."
+    ],
+    [
+      "Original file integrity",
+      "PASS",
+      "Source bytes unchanged; SHA-256 recorded."
+    ],
+    [
+      "Angular-frequency arithmetic",
+      "PASS",
+      "2*pi*50 = 314.1592653589793 rad/s; nominal period = 20 ms."
+    ],
+    [
+      "PSCAD build and EMT simulation",
+      "BLOCKED",
+      "PSCAD launch failed with system DLL relocation error; API connection failed with WinError 10013. No build or waveform result obtained."
+    ]
+  ],
+  "simulation_status": "NOT RUN - environment blocked"
+}
